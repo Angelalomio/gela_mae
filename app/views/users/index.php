@@ -31,7 +31,7 @@
       <div class="max-w-6xl mx-auto bg-[#fdfaf5] border-4 border-[#4a3728] rounded-2xl p-8 shadow-2xl relative">
         <div class="absolute inset-3 border-2 border-[#8b6b4f] rounded-xl pointer-events-none"></div>
 
-        <h1 class="text-4xl font-['Special_Elite'] text-center mb-10 tracking-wide">📚 Students List</h1>
+        <h1 class="text-4xl font-['Special_Elite'] text-center mb-10 tracking-wide">Students List</h1>
 
         <!-- Search Bar -->
         <form method="get" action="<?=site_url('users/index')?>" class="flex gap-2 mb-8 max-w-md mx-auto">
