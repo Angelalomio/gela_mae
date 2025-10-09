@@ -27,7 +27,7 @@
                 d="M5.121 17.804A13.937 13.937 0 0112 15c2.485 0 4.797.755 6.879 2.046M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
             </svg>
           </div>
-          <h2 class="text-3xl font-['Special_Elite'] text-[#4a3728] font-bold tracking-wide">Sign In</h2>
+          <h2 class="text-3xl font-['Special_Elite'] text-[#4a3728] font-bold tracking-wide">Log In</h2>
           <p class="text-[#6b5a4a] italic text-sm mt-1">Welcome back, please log in</p>
         </div>
 
